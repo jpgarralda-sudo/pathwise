@@ -12,6 +12,8 @@ La web es estática (HTML + CSS, sin build): basta con abrir `index.html` en el 
 - **Hero cinemático (`.hero`):** es una escena SVG en capas (gráfico de posiciones → palabra gigante → pista → sombra → UI). Las entradas son keyframes CSS con retrasos por elemento. [js/main.js](js/main.js) solo pone la variable `--p` (0–1, cuánto se ha hecho scroll del hero) y el CSS la usa en los *envoltorios* `.layer-*`. Las animaciones de entrada van en los hijos, para que los dos `transform` no se pisen. Con `prefers-reduced-motion` se desactiva todo.
 - **Gráfico del hero:** sus cifras son **ilustrativas** y así se indica en la web. No las presentes como datos reales.
 - **Formulario de aviso:** no tiene backend. Está desactivado y marcado como pendiente. No lo conectes a ningún servicio ni guardes correos sin que el equipo lo decida.
+- **Rotor Wankel (`#publico`):** [js/wankel.js](js/wankel.js) dibuja con three.js un rotor Wankel girando detrás de la sección. three.js (r180, licencia MIT) está copiado en `js/vendor/three/`, sin CDN. Es un módulo ES: **abriendo `index.html` como archivo no se ve el rotor**, porque el navegador bloquea los módulos en `file://`. Para verlo, sirve la carpeta (`python -m http.server`). Si no hay WebGL o se pide movimiento reducido, la sección funciona igual sin animación.
+- **Chatbot:** `index.html` carga `servidor-mcp/chat/chatbot.js` y `chatbot.css` (la esfera abajo a la derecha). Responde con el RAG sobre `servidor-mcp/docs/` (métricas, personalización y añadidos futuros), así que solo funciona con `uv run chat/servidor_chat.py` en marcha dentro de `servidor-mcp/`. Si cambian los documentos, hay que reindexar: `uv run rag/indexar.py --carpetas docs`.
 - **Fuentes:** Sora para titulares, la palabra gigante y los números (`--font-display`), y Onest para los textos (`--font`), desde Google Fonts.
 
 ## Convenciones
@@ -19,7 +21,7 @@ La web es estática (HTML + CSS, sin build): basta con abrir `index.html` en el 
 - Texto visible de la web en español; commits, nombres de variables, funciones, clases y comentarios de código en inglés.
 - Sin emojis.
 - No inventes datos ni cifras.
-- Sin dependencias externas nuevas.
+- Sin dependencias externas nuevas. La única es three.js, copiada en el repo para el rotor Wankel.
 
 ## Producto
 

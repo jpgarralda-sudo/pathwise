@@ -11,10 +11,10 @@
 
 // ===== Textos: cambiadlos para vuestra startup =====
 const IAX = {
-  nombre: "Asistente de Cierzo Labs",
-  subtitulo: "Responde con nuestro manual y cita la fuente",
-  saludo: "Hola, soy el asistente de Cierzo Labs. Pregúntame lo que quieras: respondo con nuestra documentación y te digo de dónde sale cada cosa.",
-  sugerencias: ["¿Cuántos días me dan por mudanza?", "¿Puedo teletrabajar?", "¿Cuánto cobráis por una web?"],
+  nombre: "Asistente de Parrilla y rebufo",
+  subtitulo: "Responde con nuestra documentación y cita la fuente",
+  saludo: "Hola, soy el asistente de Parrilla y rebufo. Pregúntame por las métricas que analizamos, cómo personalizarlas o qué tenemos pensado para más adelante. Te digo de dónde sale cada respuesta.",
+  sugerencias: ["¿Qué métricas ofrecéis?", "¿Puedo exportar los gráficos?", "¿Vais a analizar MotoGP?"],
   servidor: "http://127.0.0.1:8787/preguntar",
 };
 

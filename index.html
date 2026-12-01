@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300..700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
   <script src="js/main.js" defer></script>
+  <script type="module" src="js/wankel.js"></script>
 </head>
 <body class="has-hero">
 
@@ -153,7 +154,9 @@
     </section>
 
     <!-- ===== Audience ===== -->
-    <section id="publico" class="section">
+    <section id="publico" class="section section--has-bg">
+      <!-- Decorative Wankel rotor, drawn by js/wankel.js with three.js -->
+      <canvas class="wankel" aria-hidden="true"></canvas>
       <div class="container">
         <span class="section-label">Para quién</span>
         <h2 class="section__title">Para quien se queda con preguntas</h2>
@@ -238,6 +241,10 @@
       <p class="footer__disclaimer">Parrilla y rebufo es un proyecto independiente. No está afiliado, asociado ni respaldado por Formula 1 ni por ninguna escudería. Fórmula 1 y F1 son marcas de sus respectivos propietarios.</p>
     </div>
   </footer>
+
+  <!-- Chatbot: answers from servidor-mcp/docs via RAG. Needs `uv run chat/servidor_chat.py` running in servidor-mcp/ -->
+  <link rel="stylesheet" href="servidor-mcp/chat/chatbot.css">
+  <script src="servidor-mcp/chat/chatbot.js" defer></script>
 
 </body>
 </html>

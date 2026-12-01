@@ -2,12 +2,12 @@
 
 .iax {
   /* ===== Colores: cambiadlos a vuestro gusto ===== */
-  --iax-noche: #02010D;      /* fondo de la cabecera (abajo) */
-  --iax-indigo: #0E0850;     /* fondo de la cabecera (arriba) y texto */
-  --iax-azul: #2717DC;       /* color principal: esfera, citas, botones */
-  --iax-electrico: #4361EE;  /* brillo de la esfera y degradados */
-  --iax-bruma: #AFC5F5;      /* detalles suaves: ondas, bordes */
-  --iax-hielo: #EEF3FC;      /* fondo del panel */
+  --iax-noche: #1F1B18;      /* fondo de la cabecera (abajo) */
+  --iax-indigo: #2B2622;     /* fondo de la cabecera (arriba) y texto */
+  --iax-azul: #9A5B12;       /* color principal: esfera, citas, botones (ámbar oscuro: el texto blanco se lee) */
+  --iax-electrico: #E8A33D;  /* brillo de la esfera y degradados */
+  --iax-bruma: #E7D3B8;      /* detalles suaves: ondas, bordes */
+  --iax-hielo: #F7F1E8;      /* fondo del panel */
   --iax-fuente: inherit;     /* usa la fuente de vuestra web; o poned otra, p. ej. "Inter", sans-serif */
 
   --iax-tinta-suave: color-mix(in srgb, var(--iax-indigo) 62%, transparent);
