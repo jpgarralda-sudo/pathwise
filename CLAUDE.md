@@ -45,3 +45,5 @@ Esta paleta violeta y turquesa sustituye a la original de [Brief.md](Brief.md), 
 ## Equipo
 
 Jorge (DAM, ASIR), Victor (Ciencia de Datos), Jaime (DAM, Información y Documentación). Sin roles fijos todavía.
+
+@servidor-mcp/CLAUDE.md
