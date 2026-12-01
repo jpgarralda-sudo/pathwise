@@ -1,18 +1,18 @@
-// Pathwise — efecto de scroll del hero.
-// Calcula cuánto se ha recorrido el hero (0 = arriba, 1 = ya ha salido) y lo
-// guarda en la variable CSS --p. El CSS la usa para mover las capas:
-// la escena se acerca, la palabra baja y los montes se abren hacia los lados.
+// Parrilla y rebufo — hero scroll effect.
+// Computes how far the hero has been scrolled (0 = top, 1 = fully out of view)
+// and stores it in the CSS variable --p. The CSS uses it to move the layers:
+// the scene zooms in, the word drops and the track slides down.
 
 (function () {
-  const hero = document.querySelector('.hero-cine');
+  const hero = document.querySelector('.hero');
   if (!hero) return;
 
-  const reducido = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let pendiente = false;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let scheduled = false;
 
-  function actualizar() {
-    pendiente = false;
-    if (reducido.matches) {
+  function update() {
+    scheduled = false;
+    if (reducedMotion.matches) {
       hero.style.setProperty('--p', '0');
       return;
     }
@@ -21,12 +21,12 @@
   }
 
   window.addEventListener('scroll', function () {
-    if (!pendiente) {
-      pendiente = true;
-      requestAnimationFrame(actualizar);
+    if (!scheduled) {
+      scheduled = true;
+      requestAnimationFrame(update);
     }
   }, { passive: true });
 
-  window.addEventListener('resize', actualizar);
-  actualizar();
+  window.addEventListener('resize', update);
+  update();
 })();

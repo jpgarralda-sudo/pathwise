@@ -3,326 +3,239 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pathwise — tu coach de LoL con IA</title>
-  <meta name="description" content="Pathwise revisa tus partidas de League of Legends, te dice qué falló y te da ejercicios concretos para mejorar.">
+  <title>Parrilla y rebufo — temporadas de F1 explicadas con datos</title>
+  <meta name="description" content="Parrilla y rebufo analiza temporadas de Fórmula 1 con datos públicos y te explica, carrera a carrera, por qué salieron como salieron.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300..700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
   <script src="js/main.js" defer></script>
 </head>
-<body class="con-hero">
+<body class="has-hero">
 
   <header class="nav">
-    <nav class="contenedor nav__interior" aria-label="Principal">
-      <a href="#inicio" class="nav__logo">Path<span>wise</span></a>
-      <ul class="nav__enlaces">
+    <nav class="container nav__inner" aria-label="Principal">
+      <a href="#inicio" class="nav__logo">Parrilla y <span>rebufo</span></a>
+      <ul class="nav__links">
         <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#equipo">Equipo</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#publico">Para quién</a></li>
+        <li><a href="#alcance">Alcance</a></li>
+        <li><a href="#aviso">Aviso</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
 
-    <!-- ===== Inicio ===== -->
-    <section id="inicio" class="hero-cine" aria-labelledby="titulo-inicio">
+    <!-- ===== Hero ===== -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
 
-      <!-- Capa 1: escena (un valle nocturno con un nexo de cristal al fondo) -->
-      <div class="capa capa-escena" aria-hidden="true">
-        <svg class="escena" viewBox="0 0 1440 810" preserveAspectRatio="xMidYMid slice">
+      <!-- Layer 1: scene (position chart; illustrative data, not real) -->
+      <div class="layer layer-scene" aria-hidden="true">
+        <svg class="scene" viewBox="0 0 1440 810" preserveAspectRatio="xMidYMid slice">
           <defs>
-            <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#0A0812"/>
-              <stop offset=".55" stop-color="#1B1433"/>
-              <stop offset="1" stop-color="#110E19"/>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#171411"/>
+              <stop offset=".55" stop-color="#2B2622"/>
+              <stop offset="1" stop-color="#1F1B18"/>
             </linearGradient>
-            <radialGradient id="halo" cx="720" cy="340" r="520" gradientUnits="userSpaceOnUse">
-              <stop offset="0" stop-color="#8E6FD8" stop-opacity=".55"/>
-              <stop offset=".35" stop-color="#8E6FD8" stop-opacity=".18"/>
-              <stop offset="1" stop-color="#8E6FD8" stop-opacity="0"/>
+            <radialGradient id="glow" cx="720" cy="330" r="560" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#E8A33D" stop-opacity=".22"/>
+              <stop offset=".4" stop-color="#E8A33D" stop-opacity=".07"/>
+              <stop offset="1" stop-color="#E8A33D" stop-opacity="0"/>
             </radialGradient>
-            <radialGradient id="suelo">
-              <stop offset="0" stop-color="#4FB3BF" stop-opacity=".16"/>
-              <stop offset="1" stop-color="#4FB3BF" stop-opacity="0"/>
-            </radialGradient>
-            <linearGradient id="cristal" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#E4DAFA"/>
-              <stop offset=".45" stop-color="#A58BE2"/>
-              <stop offset="1" stop-color="#4FB3BF"/>
-            </linearGradient>
-            <filter id="desenfoque" x="-50%" y="-50%" width="200%" height="200%">
-              <feGaussianBlur stdDeviation="18"/>
-            </filter>
           </defs>
 
-          <rect width="1440" height="810" fill="url(#cielo)"/>
-          <rect width="1440" height="810" fill="url(#halo)"/>
+          <rect width="1440" height="810" fill="url(#sky)"/>
+          <rect width="1440" height="810" fill="url(#glow)"/>
 
-          <!-- Haz de luz vertical -->
-          <rect x="700" y="0" width="40" height="420" fill="#A58BE2" opacity=".12" filter="url(#desenfoque)"/>
-
-          <!-- Cordilleras -->
-          <path d="M0 470 L120 430 L260 455 L380 400 L520 440 L640 392 L720 420 L820 386 L960 436 L1080 404 L1220 450 L1340 420 L1440 446 V810 H0Z" fill="#191330"/>
-          <path d="M0 540 L160 505 L300 528 L470 488 L600 520 L720 500 L860 522 L1010 486 L1160 526 L1300 500 L1440 520 V810 H0Z" fill="#130F22"/>
-          <ellipse cx="720" cy="560" rx="620" ry="140" fill="url(#suelo)"/>
-
-          <!-- Nexo de cristal -->
-          <g class="escena__nexo">
-            <circle cx="720" cy="330" r="90" fill="#8E6FD8" opacity=".35" filter="url(#desenfoque)"/>
-            <polygon points="720,210 768,330 720,452 672,330" fill="url(#cristal)" opacity=".92"/>
-            <polygon points="720,210 768,330 720,330" fill="#FFFFFF" opacity=".22"/>
-            <polygon points="720,330 672,330 720,452" fill="#110E19" opacity=".18"/>
-            <ellipse cx="720" cy="470" rx="120" ry="10" fill="#4FB3BF" opacity=".25" filter="url(#desenfoque)"/>
+          <!-- Chart sits in the free band between the UI header and the giant word -->
+          <g transform="translate(0 150)">
+          <!-- Grid: one row per position -->
+          <g stroke="#A89F94" stroke-opacity=".14" stroke-width="1">
+            <line x1="160" y1="230" x2="1280" y2="230"/>
+            <line x1="160" y1="280" x2="1280" y2="280"/>
+            <line x1="160" y1="330" x2="1280" y2="330"/>
+            <line x1="160" y1="380" x2="1280" y2="380"/>
+            <line x1="160" y1="430" x2="1280" y2="430"/>
+          </g>
+          <g fill="#A89F94" fill-opacity=".55" font-family="Onest, system-ui, sans-serif" font-size="14">
+            <text x="118" y="235">P1</text>
+            <text x="118" y="285">P2</text>
+            <text x="118" y="335">P3</text>
+            <text x="118" y="385">P4</text>
+            <text x="118" y="435">P5</text>
+            <text x="1280" y="465" text-anchor="end">Datos ilustrativos</text>
           </g>
 
-          <!-- Motas de luz -->
-          <g fill="#C9B8F0">
-            <circle class="escena__mota" cx="380" cy="300" r="2" opacity=".5"/>
-            <circle class="escena__mota" cx="530" cy="220" r="1.5" opacity=".4"/>
-            <circle class="escena__mota" cx="610" cy="390" r="2.5" opacity=".45"/>
-            <circle class="escena__mota" cx="850" cy="260" r="2" opacity=".5"/>
-            <circle class="escena__mota" cx="940" cy="360" r="1.5" opacity=".35"/>
-            <circle class="escena__mota" cx="1060" cy="230" r="2" opacity=".4"/>
-            <circle class="escena__mota" cx="1190" cy="320" r="1.5" opacity=".3"/>
-            <circle class="escena__mota" cx="260" cy="380" r="1.5" opacity=".3"/>
+          <!-- Driver lines (illustrative) -->
+          <g class="scene__lines" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+            <polyline stroke="#A89F94" stroke-opacity=".6" points="160,430 272,380 384,380 496,380 608,380 720,380 832,380 944,330 1056,380 1168,380 1280,380"/>
+            <polyline stroke="#8DB59A" points="160,280 272,280 384,330 496,330 608,230 720,330 832,330 944,380 1056,280 1168,280 1280,330"/>
+            <polyline stroke="#E07A5F" points="160,230 272,230 384,230 496,230 608,330 720,280 832,280 944,280 1056,330 1168,330 1280,280"/>
+            <polyline stroke="#E8A33D" stroke-width="4" points="160,330 272,330 384,280 496,280 608,280 720,230 832,230 944,230 1056,230 1168,230 1280,230"/>
           </g>
-          <g fill="#7FD0D8">
-            <circle class="escena__mota" cx="460" cy="330" r="1.5" opacity=".4"/>
-            <circle class="escena__mota" cx="790" cy="410" r="2" opacity=".45"/>
-            <circle class="escena__mota" cx="1000" cy="300" r="1.5" opacity=".35"/>
           </g>
         </svg>
       </div>
 
-      <!-- Capa 2: palabra gigante, detrás de los montes -->
-      <div class="capa capa-palabra" aria-hidden="true">
-        <p class="palabra"><span style="--d:0ms">P</span><span style="--d:100ms">a</span><span style="--d:270ms">t</span><span style="--d:240ms">h</span><span style="--d:200ms">w</span><span style="--d:370ms">i</span><span style="--d:150ms">s</span><span style="--d:320ms">e</span></p>
+      <!-- Layer 2: giant word, behind the track -->
+      <div class="layer layer-word" aria-hidden="true">
+        <p class="word"><span style="--d:0ms">Parrilla</span> <span style="--d:160ms">y</span> <span style="--d:280ms">rebufo</span></p>
       </div>
 
-      <!-- Capa 3: cordillera continua en primer plano, tapa el pie de la palabra -->
-      <div class="capa capa-monte" aria-hidden="true">
-        <svg class="monte" viewBox="0 0 1440 200" preserveAspectRatio="none">
+      <!-- Layer 3: track strip in the foreground, covers the bottom of the word -->
+      <div class="layer layer-track" aria-hidden="true">
+        <svg class="track" viewBox="0 0 1440 200" preserveAspectRatio="none">
           <defs>
-            <linearGradient id="roca" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#1A1428"/>
-              <stop offset="1" stop-color="#08060D"/>
-            </linearGradient>
-            <linearGradient id="borde-monte" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0" stop-color="#4FB3BF"/>
-              <stop offset=".5" stop-color="#8E6FD8"/>
-              <stop offset="1" stop-color="#4FB3BF"/>
+            <linearGradient id="asphalt" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2B2622"/>
+              <stop offset="1" stop-color="#141210"/>
             </linearGradient>
           </defs>
-          <path d="M0 60 L70 48 L140 66 L210 52 L290 84 L360 70 L440 92 L520 78 L600 98 L680 86 L760 100 L840 84 L920 96 L1000 76 L1080 88 L1160 64 L1240 76 L1320 52 L1390 62 L1440 50 L1440 200 L0 200Z" fill="url(#roca)"/>
-          <path d="M0 60 L70 48 L140 66 L210 52 L290 84 L360 70 L440 92 L520 78 L600 98 L680 86 L760 100 L840 84 L920 96 L1000 76 L1080 88 L1160 64 L1240 76 L1320 52 L1390 62 L1440 50" fill="none" stroke="url(#borde-monte)" stroke-opacity=".55" stroke-width="2" vector-effect="non-scaling-stroke"/>
+          <path d="M0 70 C360 40 1080 100 1440 60 L1440 200 L0 200Z" fill="url(#asphalt)"/>
+          <path d="M0 70 C360 40 1080 100 1440 60" fill="none" stroke="#E8A33D" stroke-opacity=".6" stroke-width="2" stroke-dasharray="18 14" vector-effect="non-scaling-stroke"/>
         </svg>
       </div>
 
-      <!-- Capa 4: sombra para la legibilidad -->
-      <div class="capa capa-sombra" aria-hidden="true"></div>
+      <!-- Layer 4: shade for legibility -->
+      <div class="layer layer-shade" aria-hidden="true"></div>
 
-      <!-- Capa 5: interfaz -->
-      <div class="contenedor hero-cine__ui">
-        <div class="hero-cine__cabecera">
-          <h1 id="titulo-inicio" class="hero-cine__titulo"><span class="desliza desliza--abajo">¿Juegas, pierdes y no sabes por qué?</span></h1>
-          <div class="hero-cine__lado">
-            <p class="hero-cine__subtitulo"><span class="desliza desliza--arriba">Pathwise revisa tus partidas de League of Legends, te dice qué falló y te da ejercicios concretos para la próxima.</span></p>
-            <a href="#contacto" class="boton boton--principal hero-cine__cta">Analiza tu partida</a>
+      <!-- Layer 5: UI -->
+      <div class="container hero__ui">
+        <div class="hero__head">
+          <h1 id="hero-title" class="hero__title"><span class="slide slide--down">¿Qué pasó de verdad en esa carrera?</span></h1>
+          <div class="hero__side">
+            <p class="hero__subtitle"><span class="slide slide--up">Parrilla y rebufo analiza temporadas de Fórmula 1 con datos públicos y te explica, con calma y a toro pasado, por qué salieron como salieron.</span></p>
+            <a href="#aviso" class="button button--primary hero__cta">Avísame cuando esté</a>
+            <p class="hero__note">El gráfico del fondo usa datos ilustrativos, no reales.</p>
           </div>
         </div>
 
-        <ol class="pasos" aria-label="Cómo funciona">
-          <li class="paso"><div class="paso__fila"><span class="paso__num">01</span><span class="paso__texto">Juegas tu partida,<br>como siempre.</span></div></li>
-          <li class="paso"><div class="paso__fila"><span class="paso__num">02</span><span class="paso__texto">La revisamos<br>minuto a minuto.</span></div></li>
-          <li class="paso"><div class="paso__fila"><span class="paso__num">03</span><span class="paso__texto">Te señalamos los<br>errores que más pesan.</span></div></li>
-          <li class="paso"><div class="paso__fila"><span class="paso__num">04</span><span class="paso__texto">Practicas con<br>un reto concreto.</span></div></li>
+        <ol class="steps" aria-label="Cómo funciona">
+          <li class="step"><div class="step__row"><span class="step__num">01</span><span class="step__text">Eliges una temporada<br>o una carrera.</span></div></li>
+          <li class="step"><div class="step__row"><span class="step__num">02</span><span class="step__text">Reunimos los<br>datos públicos.</span></div></li>
+          <li class="step"><div class="step__row"><span class="step__num">03</span><span class="step__text">Los cruzamos<br>vuelta a vuelta.</span></div></li>
+          <li class="step"><div class="step__row"><span class="step__num">04</span><span class="step__text">Te lo contamos<br>sin jerga.</span></div></li>
         </ol>
       </div>
     </section>
 
-    <!-- ===== Servicios ===== -->
-    <section id="servicios" class="seccion seccion--alterna">
-      <div class="contenedor">
-        <span class="etiqueta-seccion">Servicios</span>
-        <h2 class="seccion__titulo">Cada partida te enseña algo. Te ayudamos a verlo.</h2>
-        <p class="seccion__intro">No te soltamos una lista de cincuenta fallos. Buscamos lo que más te está frenando y te damos un paso claro para tu próxima partida.</p>
+    <!-- ===== Services ===== -->
+    <section id="servicios" class="section section--alt">
+      <div class="container">
+        <span class="section-label">Servicios</span>
+        <h2 class="section__title">Los datos ya están ahí. Te ayudamos a leerlos.</h2>
+        <p class="section__intro">Los tiempos, las paradas y las posiciones de cada carrera son públicos, pero entenderlos lleva horas. Nosotros hacemos ese trabajo y te lo dejamos claro.</p>
 
-        <div class="rejilla rejilla--3">
-          <article class="tarjeta">
-            <div class="tarjeta__numero">01</div>
-            <h3>Análisis de partidas</h3>
-            <p>Revisamos tu partida y detectamos tus errores mecánicos, estratégicos y de build, con el minuto exacto en que pasaron.</p>
-            <div class="ejemplo">
+        <div class="grid grid--2">
+          <article class="card">
+            <div class="card__number">01</div>
+            <h3>Dashboard interactivo</h3>
+            <p>Explora una temporada a tu ritmo: posiciones, tiempos por vuelta, paradas y estrategias, con filtros por carrera y por piloto. Incluye un mapa con la posición de cada piloto en el circuito a lo largo de la carrera.</p>
+            <div class="example">
               <strong>Por ejemplo</strong>
-              «Entre el minuto 8 y el 12 perdiste 25 de CS por hacer back con la oleada a mitad de línea.»
+              Elige dos pilotos y compara su ritmo vuelta a vuelta para ver dónde se ganó o se perdió la carrera.
             </div>
           </article>
 
-          <article class="tarjeta">
-            <div class="tarjeta__numero">02</div>
-            <h3>Propuestas de mejora</h3>
-            <p>Para cada punto débil, un ejercicio concreto y medible que puedes practicar en tu próxima ranked o en normales.</p>
-            <div class="ejemplo">
+          <article class="card">
+            <div class="card__number">02</div>
+            <h3>Informes automáticos</h3>
+            <p>Al acabar cada carrera y al cerrar la temporada, un informe que resume qué pasó y por qué, contado de forma sencilla.</p>
+            <div class="example">
               <strong>Por ejemplo</strong>
-              «Reto: antes de cada back, empuja la oleada a la torre. Objetivo: 3 de cada 4 backs.»
-            </div>
-          </article>
-
-          <article class="tarjeta">
-            <div class="tarjeta__numero">03</div>
-            <h3>Análisis de composición</h3>
-            <p>Estudiamos las sinergias entre los campeones de tu equipo y te ayudamos a elegir runas y build según la partida.</p>
-            <div class="ejemplo">
-              <strong>Por ejemplo</strong>
-              «Tu equipo tiene mucho engage y poco peel: con tu ADC, prioriza runas de supervivencia.»
+              Un repaso de cómo cambió la clasificación del campeonato carrera a carrera y en qué momentos se decidió.
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===== Proyectos ===== -->
-    <section id="proyectos" class="seccion">
-      <div class="contenedor">
-        <span class="etiqueta-seccion">Proyectos</span>
-        <h2 class="seccion__titulo">En qué estamos trabajando</h2>
-        <p class="seccion__intro">Empezamos por lo que más te va a ayudar a subir: entender tus propias partidas.</p>
+    <!-- ===== Audience ===== -->
+    <section id="publico" class="section">
+      <div class="container">
+        <span class="section-label">Para quién</span>
+        <h2 class="section__title">Para quien se queda con preguntas</h2>
+        <p class="section__intro">Si al acabar una carrera te preguntas por qué paró en esa vuelta o dónde perdió el tiempo, esto es para ti.</p>
 
-        <div class="rejilla rejilla--2">
-          <article class="proyecto proyecto--destacado">
-            <span class="estado estado--desarrollo">En desarrollo</span>
-            <h3>Analizador de partidas con propuestas de mejora</h3>
-            <p>Nuestro producto principal. Sube tu partida y recibe:</p>
-            <ul>
-              <li>Un repaso de lo que hiciste bien.</li>
-              <li>Los 1 a 3 errores que más te están costando.</li>
-              <li>Ejercicios para corregirlos en tus siguientes partidas.</li>
-            </ul>
-            <p class="proyecto__nota">Tras el lanzamiento seguiremos con mantenimiento y mejoras continuas.</p>
+        <div class="grid grid--2">
+          <article class="panel panel--featured">
+            <span class="badge badge--primary">Público principal</span>
+            <h3>Aficionados con ganas de entender</h3>
+            <p>Ves las carreras y te gusta ir más allá del resultado. Aquí buscas las respuestas en los datos, sin necesidad de saber programar ni de montar tus propias hojas de cálculo.</p>
           </article>
 
-          <article class="proyecto">
-            <span class="estado estado--proximo">Próximamente</span>
-            <h3>Equipos, composición y builds</h3>
-            <p>Un módulo para entender tu draft antes de que empiece la partida:</p>
-            <ul>
-              <li>Sinergias y puntos débiles de la composición.</li>
-              <li>Ayuda para construir tus builds de runas.</li>
-            </ul>
+          <article class="panel">
+            <span class="badge badge--data">También para</span>
+            <h3>Periodistas y creadores de contenido</h3>
+            <p>Gráficos y resúmenes basados en datos públicos para apoyar tus crónicas, vídeos o hilos, y para comprobar lo que cuentas.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===== Equipo ===== -->
-    <section id="equipo" class="seccion seccion--alterna">
-      <div class="contenedor">
-        <span class="etiqueta-seccion">Equipo</span>
-        <h2 class="seccion__titulo">Quiénes estamos detrás</h2>
-        <p class="seccion__intro">Tres personas que juegan, programan y analizan datos, y que también se han quedado atascadas alguna vez.</p>
+    <!-- ===== Scope ===== -->
+    <section id="alcance" class="section section--alt">
+      <div class="container">
+        <span class="section-label">Alcance</span>
+        <h2 class="section__title">Lo que no hacemos</h2>
+        <p class="section__intro">Preferimos hacer pocas cosas y hacerlas bien. Miramos hacia atrás, con la carrera ya terminada, para entender lo que pasó.</p>
 
-        <div class="rejilla rejilla--3">
-          <!-- Cada tarjeta: 1) foto, 2) nombre + nick de LoL, 3) descripción.
-               Para poner la foto real, sustituye el <span> de .miembro__foto por:
-               <img src="img/equipo/jorge.jpg" alt="Foto de Jorge"> -->
-          <article class="miembro">
-            <div class="miembro__foto">
-              <span class="miembro__inicial" aria-hidden="true">J</span>
-            </div>
-            <div class="miembro__cuerpo">
-              <h3 class="miembro__nombre">Jorge</h3>
-              <!-- TODO: nick de LoL -->
-              <p class="miembro__nick">Nick: <span class="pendiente">por completar</span></p>
-              <p class="miembro__descripcion">DAM y ASIR. Se encarga de que el analizador funcione de principio a fin, desde que subes tu partida hasta que te llega el análisis.</p>
-              <a href="equipo/jorge.html" class="enlace-ficha">Ver ficha →</a>
-            </div>
+        <div class="grid grid--3">
+          <article class="card">
+            <h3>Vídeo de las carreras</h3>
+            <p>No mostramos imágenes de carrera. La única excepción es el mapa con la posición de los pilotos.</p>
           </article>
-
-          <article class="miembro">
-            <div class="miembro__foto miembro__foto--acento">
-              <span class="miembro__inicial" aria-hidden="true">V</span>
-            </div>
-            <div class="miembro__cuerpo">
-              <h3 class="miembro__nombre">Victor</h3>
-              <!-- TODO: nick de LoL -->
-              <p class="miembro__nick">Nick: <span class="pendiente">por completar</span></p>
-              <p class="miembro__descripcion">Ciencia de Datos. Convierte tus partidas en datos: cuánto CS perdiste, en qué minutos y qué patrón se repite.</p>
-              <a href="equipo/victor.html" class="enlace-ficha">Ver ficha →</a>
-            </div>
+          <article class="card">
+            <h3>Tiempo real</h3>
+            <p>No seguimos la carrera mientras se corre. Analizamos carreras ya terminadas.</p>
           </article>
-
-          <article class="miembro">
-            <div class="miembro__foto">
-              <span class="miembro__inicial" aria-hidden="true">J</span>
-            </div>
-            <div class="miembro__cuerpo">
-              <h3 class="miembro__nombre">Jaime</h3>
-              <!-- TODO: nick de LoL -->
-              <p class="miembro__nick">Nick: <span class="pendiente">por completar</span></p>
-              <p class="miembro__descripcion">DAM e Información y Documentación. Ordena los ejercicios y consejos para que siempre sepas cuál es tu siguiente paso.</p>
-              <a href="equipo/jaime.html" class="enlace-ficha">Ver ficha →</a>
-            </div>
+          <article class="card">
+            <h3>Predicciones en directo</h3>
+            <p>No intentamos adivinar quién va a ganar. Nos centramos en explicar lo que ya ha pasado.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===== Contacto ===== -->
-    <section id="contacto" class="seccion">
-      <div class="contenedor contacto">
+    <!-- ===== Notify form ===== -->
+    <section id="aviso" class="section">
+      <div class="container contact">
         <div>
-          <span class="etiqueta-seccion">Contacto</span>
-          <h2 class="seccion__titulo">¿Hablamos?</h2>
-          <p class="seccion__intro">Cuéntanos en qué te sientes atascado o déjanos tu Riot ID y te avisamos en cuanto puedas analizar tu primera partida.</p>
-          <!-- TODO: sustituir por el email real de Pathwise -->
-          <p>También puedes escribirnos a <a href="mailto:contacto@pathwise.example">contacto@pathwise.example</a>.</p>
+          <span class="section-label">Aviso</span>
+          <h2 id="notify-title" class="section__title">Te avisamos cuando esté listo</h2>
+          <p class="section__intro">Estamos montando el prototipo. Pronto podrás dejarnos tu correo y te escribiremos cuando puedas probarlo.</p>
         </div>
 
-        <!-- Sin backend: el formulario abre el cliente de correo. TODO: cambiar el email -->
-        <form class="formulario" action="mailto:contacto@pathwise.example" method="post" enctype="text/plain">
-          <div class="campo">
-            <label for="nombre">Nombre</label>
-            <input type="text" id="nombre" name="nombre" autocomplete="name" required>
-            <span class="campo__error">Dinos cómo te llamas.</span>
-          </div>
-
-          <div class="campo">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
-            <span class="campo__error">Revisa el email, parece que le falta algo.</span>
-          </div>
-
-          <div class="campo">
-            <label for="riot-id">Riot ID <small>(opcional)</small></label>
-            <input type="text" id="riot-id" name="riot_id" placeholder="Nombre#EUW">
-          </div>
-
-          <div class="campo">
-            <label for="mensaje">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" placeholder="Ej.: juego mid, estoy en Plata y siempre me quedo sin CS a mitad de partida." required></textarea>
-            <span class="campo__error">Escríbenos aunque sea una línea.</span>
-          </div>
-
-          <button type="submit" class="boton boton--principal">Enviar mensaje</button>
+        <!-- TODO: no backend yet. Do not wire this form to any external service or store emails until one is chosen. -->
+        <form class="form" aria-labelledby="notify-title">
+          <span class="badge badge--secondary">Pendiente</span>
+          <p class="form__note">Este formulario todavía no funciona: no enviamos ni guardamos ningún correo.</p>
+          <fieldset class="form__fields" disabled>
+            <legend class="form__legend">Aviso de lanzamiento</legend>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <button type="submit" class="button button--primary">Avísame</button>
+          </fieldset>
         </form>
       </div>
     </section>
 
   </main>
 
-  <footer class="pie">
-    <div class="contenedor pie__interior">
-      <span>© 2026 Pathwise</span>
-      <ul class="pie__enlaces">
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 Parrilla y rebufo</span>
+      <ul class="footer__links">
         <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#equipo">Equipo</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#publico">Para quién</a></li>
+        <li><a href="#alcance">Alcance</a></li>
+        <li><a href="#aviso">Aviso</a></li>
       </ul>
-      <p class="pie__aviso">Pathwise no está afiliado ni respaldado por Riot Games. League of Legends es una marca registrada de Riot Games, Inc.</p>
+      <p class="footer__disclaimer">Parrilla y rebufo es un proyecto independiente. No está afiliado, asociado ni respaldado por Formula 1 ni por ninguna escudería. Fórmula 1 y F1 son marcas de sus respectivos propietarios.</p>
     </div>
   </footer>
 
